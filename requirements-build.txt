@@ -1,0 +1,6 @@
+# Install these when building the .exe (Pillow + OpenCV + YOLO for plate blur)
+Pillow>=9.0.0
+opencv-python>=4.5.0
+numpy>=1.19.0
+ultralytics>=8.0.0
+pyinstaller>=6.0.0
